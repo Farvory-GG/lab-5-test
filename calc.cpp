@@ -51,7 +51,7 @@ double calcNegative(double x, int n)
 {
     double s = 0;
     for (int i = 1; i <= n; i++)
-        s += (i + x) * (i + x);
+        s += (i + x);
     return s;
 }
 
